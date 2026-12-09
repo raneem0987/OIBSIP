@@ -49,16 +49,16 @@ Data types: all 8 columns started as `object`. After cleaning: `Quantity` is `In
 ## Screenshots
 
 ### Data quality report
-![Data quality report](screens/1.png)
+![Data quality report](DataAnalytics-L1-CleaningData/screens/1.png)
 
 ### Missing numeric values recovered
-![Recovery before and after](screens/2.png)
+![Recovery before and after](DataAnalytics-L1-CleaningData/screens/2.png)
 
 ### Outlier detection (decision: retain)
-![Outliers decision](screens/3.png)
+![Outliers decision](DataAnalytics-L1-CleaningData/screens/3.png)
 
 ### Before vs after: summary, data types, Unknown labels and remaining nulls
-![Summary table](screens/4.png)
+![Summary table](DataAnalytics-L1-CleaningData/screens/4.png)
 
 ## Limitations and Honest Notes
 - The drop in nulls (10,082 to 52) is partly because missing categories were labelled `Unknown` (Item: 925, Payment Method: 2,935, Location: 3,681), not because the information was recovered.
