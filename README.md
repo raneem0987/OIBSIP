@@ -48,16 +48,16 @@ Data types: all 8 columns started as `object`. After cleaning: `Quantity` is `In
 
 ## Screenshots
 
-### 1. Data quality report
+### Data quality report
 ![Data quality report](screens/1.png)
 
-### 2. Missing numeric values recovered
+### Missing numeric values recovered
 ![Recovery before and after](screens/2.png)
 
-### 3. Outlier detection (decision: retain)
+### Outlier detection (decision: retain)
 ![Outliers decision](screens/3.png)
 
-### 4. Before vs after: summary, data types, Unknown labels and remaining nulls
+### Before vs after: summary, data types, Unknown labels and remaining nulls
 ![Summary table](screens/4.png)
 
 ## Limitations and Honest Notes
