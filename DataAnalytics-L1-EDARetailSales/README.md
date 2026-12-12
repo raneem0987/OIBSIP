@@ -36,25 +36,25 @@ Exploratory data analysis of a retail sales dataset to uncover sales trends, cus
 ## Screenshots
 
 ### Monthly and quarterly sales
-![Monthly and quarterly sales](screenshots/01_monthly_quarterly_sales.png)
+![Monthly and quarterly sales](screenshots/1.png)
 
 ### Customer demographics
-![Customer demographics](screenshots/02_customer_demographics.png)
+![Customer demographics](screenshots/2.png)
 
 ### Revenue by product category
-![Revenue by category](screenshots/03_revenue_by_category.png)
+![Revenue by category](screenshots/3.png)
 
 ### Top 10 best-selling products
-![Top 10 products](screenshots/04_top10_products.png)
+![Top 10 products](screenshots/4s.png)
 
 ### Share of orders vs share of revenue by price point
-![Price tier share](screenshots/05_price_tier_share.png)
+![Price tier share](screenshots/5.png)
 
 ### Correlation heatmap
-![Correlation heatmap](screenshots/06_correlation_heatmap.png)
+![Correlation heatmap](screenshots/6.png)
 
 ### Spending by age group and category
-![Age and category heatmap](screenshots/07_age_category_heatmap.png)
+![Age and category heatmap](screenshots/7.png)
 
 ## Limitations and Honest Notes
 - **No product names:** the dataset only has 3 categories. To rank "top 10 products", each **category + price point** was treated as a product (15 combinations).
@@ -68,11 +68,10 @@ Python, pandas, numpy, matplotlib, seaborn, Jupyter Notebook
 ## How to Run
 ```bash
 pip install pandas numpy matplotlib seaborn jupyter
-jupyter notebook EDA_Retail_Sales.ipynb
+jupyter notebook ERS.ipynb
 ```
-Keep `retail_sales_dataset.csv` in the same folder as the notebook, then run **Kernel > Restart & Run All**.
 
 ## Files
-- `EDA_Retail_Sales.ipynb`: full analysis with observations
+- `ERS.ipynb`: full analysis with observations
 - `retail_sales_dataset.csv`: dataset
 - `screenshots/`: charts from the notebook
