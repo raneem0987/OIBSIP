@@ -76,7 +76,7 @@ jupyter notebook Cafe_fixed.ipynb
 Keep `dirty_cafe_sales.csv` in the same folder as the notebook, then run **Kernel > Restart & Run All**.
 
 ## Files
-- `Cafe_fixed.ipynb`: full cleaning workflow with documented decisions
+- `Cafe.ipynb`: full cleaning workflow with documented decisions
 - `dirty_cafe_sales.csv`: original raw dataset
 - `cleaned_cafe_sales.csv`: cleaned output
 - `screenshots/`: before/after tables and key outputs
