@@ -36,25 +36,25 @@ Exploratory data analysis of a retail sales dataset to uncover sales trends, cus
 ## Screenshots
 
 ### Monthly and quarterly sales
-![Monthly and quarterly sales](screenshots/1.png)
+![Monthly and quarterly sales](screens/1.png)
 
 ### Customer demographics
-![Customer demographics](screenshots/2.png)
+![Customer demographics](screens/2.png)
 
 ### Revenue by product category
-![Revenue by category](screenshots/3.png)
+![Revenue by category](screens/3.png)
 
 ### Top 10 best-selling products
-![Top 10 products](screenshots/4s.png)
+![Top 10 products](screens/4s.png)
 
 ### Share of orders vs share of revenue by price point
-![Price tier share](screenshots/5.png)
+![Price tier share](screens/5.png)
 
 ### Correlation heatmap
-![Correlation heatmap](screenshots/6.png)
+![Correlation heatmap](screens/6.png)
 
 ### Spending by age group and category
-![Age and category heatmap](screenshots/7.png)
+![Age and category heatmap](screens/7.png)
 
 ## Limitations and Honest Notes
 - **No product names:** the dataset only has 3 categories. To rank "top 10 products", each **category + price point** was treated as a product (15 combinations).
