@@ -45,7 +45,7 @@ Exploratory data analysis of a retail sales dataset to uncover sales trends, cus
 ![Revenue by category](screens/3.png)
 
 ### Top 10 best-selling products
-![Top 10 products](screens/4s.png)
+![Top 10 products](screens/4.png)
 
 ### Share of orders vs share of revenue by price point
 ![Price tier share](screens/5.png)
