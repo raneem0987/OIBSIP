@@ -63,7 +63,7 @@ Data types: all 8 columns started as `object`. After cleaning: `Quantity` is `In
 ## Limitations and Honest Notes
 - The drop in nulls (10,082 to 52) is partly because missing categories were labelled `Unknown` (Item: 925, Payment Method: 2,935, Location: 3,681), not because the information was recovered.
 - The 52 remaining nulls (Quantity 23, Price Per Unit 6, Total Spent 23) could not be derived from other columns, so they were left as-is instead of guessed.
-- The dataset has no time-of-day column, so two identical rows could in theory be genuine separate sales. They were treated as duplicates because matching on all other fields at once is unlikely by chance.
+- The dataset has no time-of-day column, and with only a few items, quantities, payment methods and dates, identical rows can easily occur by chance. Some of the 214 removed rows may therefore be genuine separate sales. They were treated as duplicates to follow the task requirement, which is a judgment call.
 
 ## Tools
 Python, pandas, numpy, Jupyter Notebook
