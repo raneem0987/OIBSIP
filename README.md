@@ -6,4 +6,5 @@
 | Task | Folder |
 |---|---|
 | Level 1, Task 1: EDA Retail Sales | [DataAnalytics-L1-EDA Retail Sales](DataAnalytics-L1-EDARetailSales/) |
+| Level 1, Task 2: Customer Segmentation | [DataAnalytics-L1-CustomerSegmentation](DataAnalytics-L1-CustomerSegmentation/) |
 | Level 1, Task 3: Cleaning Data | [DataAnalytics-L1-CleaningData](DataAnalytics-L1-CleaningData/) |
