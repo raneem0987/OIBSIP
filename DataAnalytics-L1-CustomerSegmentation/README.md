@@ -6,7 +6,7 @@
 Customers of an online retailer are grouped by purchasing behaviour using **RFM analysis** (Recency, Frequency, Monetary) and **K-Means clustering**. Each segment is profiled and given a concrete marketing recommendation.
 
 ## Dataset
-- **Source:** [Online Retail II (UCI Machine Learning Repository)](https://docs.google.com/spreadsheets/d/1pRu6xlXh-wYS4zQuCDc3dtCsi9_Y8V2F/edit?usp=sharing&ouid=100950583168533009064&rtpof=true&sd=true), also available on Kaggle
+- **Source:** [Online Retail II](https://docs.google.com/spreadsheets/d/1pRu6xlXh-wYS4zQuCDc3dtCsi9_Y8V2F/edit?usp=sharing&ouid=100950583168533009064&rtpof=true&sd=true)
 - **Content:** transactions of a UK online gift retailer, December 2009 to December 2011, in two sheets (2009-2010 and 2010-2011)
 - **Size:** 1,067,371 rows and 8 columns (Invoice, StockCode, Description, Quantity, InvoiceDate, Price, Customer ID, Country)
 - **Not included in this repository:** the Excel file is 45 MB, which is above GitHub's upload limit. Download `online_retail_II.xlsx` from the link above and place it next to the notebook.
