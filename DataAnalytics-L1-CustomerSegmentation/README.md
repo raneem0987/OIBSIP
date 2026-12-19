@@ -6,7 +6,7 @@
 Customers of an online retailer are grouped by purchasing behaviour using **RFM analysis** (Recency, Frequency, Monetary) and **K-Means clustering**. Each segment is profiled and given a concrete marketing recommendation.
 
 ## Dataset
-- **Source:** [Online Retail II (UCI Machine Learning Repository)](https://archive.ics.uci.edu/dataset/502/online+retail+ii), also available on Kaggle
+- **Source:** [Online Retail II (UCI Machine Learning Repository)](https://docs.google.com/spreadsheets/d/1pRu6xlXh-wYS4zQuCDc3dtCsi9_Y8V2F/edit?usp=sharing&ouid=100950583168533009064&rtpof=true&sd=true), also available on Kaggle
 - **Content:** transactions of a UK online gift retailer, December 2009 to December 2011, in two sheets (2009-2010 and 2010-2011)
 - **Size:** 1,067,371 rows and 8 columns (Invoice, StockCode, Description, Quantity, InvoiceDate, Price, Customer ID, Country)
 - **Not included in this repository:** the Excel file is 45 MB, which is above GitHub's upload limit. Download `online_retail_II.xlsx` from the link above and place it next to the notebook.
@@ -56,16 +56,16 @@ Customers of an online retailer are grouped by purchasing behaviour using **RFM 
 ## Screenshots
 
 ### RFM distributions
-![RFM distributions](screenshots/01_rfm_distributions.png)
+![RFM distributions](screenshots/1.png)
 
 ### Elbow method and silhouette score
-![Elbow and silhouette](screenshots/02_elbow_silhouette.png)
+![Elbow and silhouette](screenshots/2.png)
 
 ### Customer segments
-![Cluster scatter plots](screenshots/03_cluster_scatter.png)
+![Cluster scatter plots](screenshots/3.png)
 
 ### Customers per segment
-![Customers per segment](screenshots/04_customers_per_segment.png)
+![Customers per segment](screenshots/4.png)
 
 ## Limitations and Honest Notes
 - Only Recency, Frequency and Monetary were used (no product, country or seasonality information).
@@ -86,5 +86,5 @@ Place `online_retail_II.xlsx` in the same folder as the notebook, then run **Ker
 
 ## Files
 - `Customer_Segmentation.ipynb`: full analysis with observations
-- `customer_segments.csv`: RFM values and segment for each of the 5,878 customers
+- `customerSegments.csv`: RFM values and segment for each of the 5,878 customers
 - `screenshots/`: charts from the notebook
