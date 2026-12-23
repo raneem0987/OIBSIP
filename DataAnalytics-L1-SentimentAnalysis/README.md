@@ -6,7 +6,6 @@
 Machine learning models are trained to classify the sentiment of tweets about US airlines as **positive, negative or neutral**. Three models are compared, the best one is selected on metrics that suit imbalanced data, and its mistakes are analysed.
 
 ## Dataset
-- **Source:** [Twitter US Airline Sentiment (Kaggle)](https://www.kaggle.com/datasets/crowdflower/twitter-airline-sentiment)
 - **Size:** 14640 tweets about six airlines (United, US Airways, American, Southwest, Delta, Virgin America), 15 columns
 - **Used columns:** `text` (the tweet) and `airline_sentiment` (the label)
 - **Class balance:** negative 9178 (62.7%), neutral 3099 (21.2%), positive 2363 (16.1%)
@@ -50,13 +49,13 @@ The best model misclassifies 637 of 2882 test tweets (22.1%). Typical causes fou
 ## Screenshots
 
 ### Sentiment distribution and sentiment by airline
-![Sentiment distribution](screenshots/01_sentiment_distribution.png)
+![Sentiment distribution](screenshots/1.png)
 
 ### Confusion matrices
-![Confusion matrices](screenshots/02_confusion_matrices.png)
+![Confusion matrices](screenshots/2.png)
 
 ### Word clouds by sentiment
-![Word clouds](screenshots/03_word_clouds.png)
+![Word clouds](screenshots/3.png)
 
 ## Limitations
 - Sarcasm and tweets without clear sentiment words are often misclassified.
