@@ -51,13 +51,13 @@ The best model misclassifies 637 of 2882 test tweets (22.1%). Typical causes fou
 ## Screenshots
 
 ### Sentiment distribution and sentiment by airline
-![Sentiment distribution](screenshots/01_sentiment_distribution.png)
+![Sentiment distribution](screenshots/1.png)
 
 ### Confusion matrices
-![Confusion matrices](screenshots/02_confusion_matrices.png)
+![Confusion matrices](screenshots/2.png)
 
 ### Word clouds by sentiment
-![Word clouds](screenshots/03_word_clouds.png)
+![Word clouds](screenshots/3.png)
 
 ### Executive Overview
 ![Executive Overview](screenshots/4.png)
@@ -78,7 +78,7 @@ The best model misclassifies 637 of 2882 test tweets (22.1%). Typical causes fou
 ![Data Explorer](screenshots/9.png)
 
 ## Interactive Dashboard (Bonus)
-The results of this project are also available as an interactive dashboard built with **Streamlit** and **Plotly**, in the folder [`DataAnalytics-Extra-SentimentDashboard`](../DataAnalytics-Extra-SentimentDashboard/).
+The results of this project are also available as an interactive dashboard built with **Streamlit** and **Plotly**, in the folder [`DataAnalytics-Extra-SentimentDashboard`](../DataAnalytics-L1-SentimentDashboard/).
 
 - **Filters:** airline, sentiment and date range update every chart and number instantly.
 - **KPI cards:** number of tweets, share of negative, neutral and positive tweets, and a net sentiment score.
@@ -115,4 +115,4 @@ Keep `Tweets.csv` in the same folder as the notebook, then run **Kernel > Restar
 - `Tweets.csv`: original dataset
 - `tweets_cleaned.csv`: tweets after cleaning, used for modelling
 - `screenshots/`: charts from the notebook
-- Dashboard (bonus): see the [`DataAnalytics-Extra-SentimentDashboard`](../DataAnalytics-Extra-SentimentDashboard/) folder
+- Dashboard (bonus): see the [`DataAnalytics-Extra-SentimentDashboard`](../DataAnalytics-L1-SentimentDashboard/) folder
