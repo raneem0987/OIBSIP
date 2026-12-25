@@ -1,0 +1,7 @@
+{
+    "best_model": "Logistic Regression (balanced)",
+    "training_samples": 11524,
+    "testing_samples": 2882,
+    "tfidf_features": 13713,
+    "total_cleaned_records": 14406
+}
