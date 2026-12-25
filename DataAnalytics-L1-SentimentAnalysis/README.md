@@ -60,6 +60,24 @@ The best model misclassifies 637 of 2882 test tweets (22.1%). Typical causes fou
 ### Word clouds by sentiment
 ![Word clouds](screenshots/03_word_clouds.png)
 
+### Executive Overview
+![Executive Overview](screenshots/4.png)
+
+### Sentiment Intelligence
+![Sentiment Intelligence](screenshots/5.png)
+
+### Customer Complaints
+![Customer Complaints](screenshots/6.png)
+
+### AI Prediction Studio
+![AI Prediction Studio](screenshots/7.png)
+
+### Model Performance
+![Model Performance](screenshots/8.png)
+
+### Data Explorer
+![Data Explorer](screenshots/9.png)
+
 ## Interactive Dashboard (Bonus)
 The results of this project are also available as an interactive dashboard built with **Streamlit** and **Plotly**, in the folder [`DataAnalytics-Extra-SentimentDashboard`](../DataAnalytics-Extra-SentimentDashboard/).
 
