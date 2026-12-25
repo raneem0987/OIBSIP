@@ -8,7 +8,6 @@ Machine learning models are trained to classify the sentiment of tweets about US
 An interactive **Streamlit dashboard** built on this project is available in [`DataAnalytics-Extra-SentimentDashboard`](../DataAnalytics-Extra-SentimentDashboard/).
 
 ## Dataset
-- **Source:** [Twitter US Airline Sentiment (Kaggle)](https://www.kaggle.com/datasets/crowdflower/twitter-airline-sentiment)
 - **Size:** 14640 tweets about six airlines (United, US Airways, American, Southwest, Delta, Virgin America), 15 columns
 - **Used columns:** `text` (the tweet) and `airline_sentiment` (the label)
 - **Class balance:** negative 9178 (62.7%), neutral 3099 (21.2%), positive 2363 (16.1%)
