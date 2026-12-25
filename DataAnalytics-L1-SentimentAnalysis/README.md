@@ -5,7 +5,7 @@
 ## Overview
 Machine learning models are trained to classify the sentiment of tweets about US airlines as **positive, negative or neutral**. Three models are compared, the best one is selected on metrics that suit imbalanced data, and its mistakes are analysed.
 
-An interactive **Streamlit dashboard** built on this project is available in [`DataAnalytics-Extra-SentimentDashboard`](../DataAnalytics-Extra-SentimentDashboard/).
+An interactive **Streamlit dashboard** built on this project is available in [`DataAnalytics-L1-SentimentDashboard`](../DataAnalytics-L1-SentimentDashboard/).
 
 ## Dataset
 - **Size:** 14640 tweets about six airlines (United, US Airways, American, Southwest, Delta, Virgin America), 15 columns
@@ -78,7 +78,7 @@ The best model misclassifies 637 of 2882 test tweets (22.1%). Typical causes fou
 ![Data Explorer](screenshots/9.png)
 
 ## Interactive Dashboard (Bonus)
-The results of this project are also available as an interactive dashboard built with **Streamlit** and **Plotly**, in the folder [`DataAnalytics-Extra-SentimentDashboard`](../DataAnalytics-L1-SentimentDashboard/).
+The results of this project are also available as an interactive dashboard built with **Streamlit** and **Plotly**, in the folder [`DataAnalytics-L1-SentimentDashboard`](../DataAnalytics-L1-SentimentDashboard/).
 
 - **Filters:** airline, sentiment and date range update every chart and number instantly.
 - **KPI cards:** number of tweets, share of negative, neutral and positive tweets, and a net sentiment score.
@@ -115,4 +115,4 @@ Keep `Tweets.csv` in the same folder as the notebook, then run **Kernel > Restar
 - `Tweets.csv`: original dataset
 - `tweets_cleaned.csv`: tweets after cleaning, used for modelling
 - `screenshots/`: charts from the notebook
-- Dashboard (bonus): see the [`DataAnalytics-Extra-SentimentDashboard`](../DataAnalytics-L1-SentimentDashboard/) folder
+- Dashboard (bonus): see the [`DataAnalytics-L1-SentimentDashboard`](../DataAnalytics-L1-SentimentDashboard/) folder
