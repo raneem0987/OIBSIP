@@ -60,25 +60,25 @@ In this dataset a missing value often means that the house does not have the fea
 ## Screenshots
 
 ### Sale price distribution
-![Price distribution](screenshots/01_price_distribution.png)
+![Price distribution](screenshots/1.png)
 
 ### Price vs. quality and living area
-![Price relationships](screenshots/03_price_relationships.png)
+![Price relationships](screenshots/3.png)
 
 ### Missing values
-![Missing values](screenshots/04_missing_values.png)
+![Missing values](screenshots/4.png)
 
 ### Correlation heatmap
-![Correlation heatmap](screenshots/05_correlation_heatmap.png)
+![Correlation heatmap](screenshots/5.png)
 
 ### Actual vs. predicted prices
-![Actual vs predicted](screenshots/06_actual_vs_predicted.png)
+![Actual vs predicted](screenshots/6.png)
 
 ### Residual analysis
-![Residual analysis](screenshots/07_residual_analysis.png)
+![Residual analysis](screenshots/7.png)
 
 ### Most influential features
-![Coefficients](screenshots/08_coefficients.png)
+![Coefficients](screenshots/8.png)
 
 ## Limitations
 - The results come from a single 80/20 split; cross-validation would be more reliable.
