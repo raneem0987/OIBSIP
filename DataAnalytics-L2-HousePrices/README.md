@@ -62,6 +62,9 @@ In this dataset a missing value often means that the house does not have the fea
 ### Sale price distribution
 ![Price distribution](screenshots/1.png)
 
+### Numerical Features Distribution
+![Numerical Features Distribution](screenshots/2.png)
+
 ### Price vs. quality and living area
 ![Price relationships](screenshots/3.png)
 
